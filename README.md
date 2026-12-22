@@ -2,7 +2,7 @@
 
 > _(one-line pitch: what Juno does, for whom, in one sentence)_
 
-_Your name · cohort · date_
+_Devesh Pandey · ai-product-management-dec01-26-weekdays
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
