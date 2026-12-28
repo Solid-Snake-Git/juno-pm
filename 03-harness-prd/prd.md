@@ -44,8 +44,8 @@ Where the draft appears: only inside the prototype.
 
 ## 03 · Loop
 - **Cadence.** Daily on weekdays. Weekends only for a P0 signal [Decided].
-- **Attempt limit.** [Open]. Nothing in the skill file or the documents sets one.
-- **What counts as a failed attempt.** [Open].
+- **Attempt limit.**  not more than 2 retries 
+- **What counts as a failed attempt.** signals not fetched successfully from the sources.
 - **Juno stops and hands back to the PM when:**
   - Context is not confirmed. It asks questions [Decided].
   - It is a weekend and there is no P0 signal. It refuses [Decided].
@@ -60,7 +60,7 @@ Where the draft appears: only inside the prototype.
   - Each run needs the reference documents supplied again.
   - Risk IDs and temporary incident IDs restart every run, so a temporary ID cannot be matched to a later logged incident. Whether IDs must be stable: [Open].
 - **Review log.** The prototype, not Juno, saves each review: reviewer name, time, edits, and whether it was accepted as is. Transcripts are not saved, and Juno never reads the log [Built, Assumed]. If you meant that nothing at all should persist, this needs to change.
-- **Who can write to it.** Only the reviewing PM, through Accept or Reject [Built]. How long records last: [Open].
+- **Who can write to it.** Only the reviewing PM, through Accept or Reject [Built]. How long records last:30 days.
 
 ## 05 · Permissions
 | Tier | What it covers |
