@@ -34,7 +34,7 @@ Juno can draft and flag. It cannot close, create, edit, or send anything.
 
 **Access Control:**
 
-uno sees only what the signed-in PM can see. Slack is public channels only. The four reference files are the only documents.
+Juno sees only what the signed-in PM can see. Slack is public channels only. The four reference files are the only documents.
 
 **Fallback Protocols:**
 
