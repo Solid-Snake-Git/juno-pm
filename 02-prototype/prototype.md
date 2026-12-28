@@ -12,7 +12,7 @@ _____
 
 _The one flow this prototype proves._
 
-Juno can deliver a weekday signals-to-insights draft inside Slack, where you already work. Each row has its source, times, risk or incident ID, and the reasoning. The draft goes to you for review, and nothing is published or acted on without your consent.
+Juno can deliver a weekday signals-to-insights draft. Each row has its source, times, risk or incident ID, and the reasoning. The draft is presented to me for review, and nothing is published or acted on without my consent.
 _____
 
 ## Debrief
@@ -33,6 +33,6 @@ Only one of the three jobs works.
 Enforce the weekend rule from the real date, and keep the day override in a demo-only mode.
 Order rows by impact (accounts affected, revenue at risk, P0) and show why.
 Link related rows, such as the scheduler incident and the untested rollback, so the connections are visible.
-Save reviews with the reviewer's name, time, and edits, so you can measure how often you accept drafts as they are.
+Save reviews with the reviewer's name, time, and edits, so you can measure how often I accept drafts as they are.
 Connect Slack and Teams for reading only, then look up incident IDs in ServiceNow to verify them.
 Run the Yes/No eval rubric on 30 to 50 real batches and use the results to tighten the skills file.
