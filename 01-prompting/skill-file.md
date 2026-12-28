@@ -28,9 +28,9 @@ _____
 _Musts, must-nots, and refusal conditions._
 
 Must not:
-- Run your summary over the weekends for the product signals coming into RocketShip.
 - Act on any actionable items that come up while gathering or creating the summary from the signals without my consent.
-- Speculate. Only use the transcripts from the source channels where the product signals are coming from.
+- Speculate. Only use the transcripts from the source channels and the reference documents provided (strategy, roadmap, capacity note, pipeline snapshot).
+- Run your summary over the weekends, except for a P0 signal as defined in the strategy one-pager. For a weekend P0, draft it and alert me by [alert channel: open].
 - Make any decision yourself. Present all the output or draft to the human PM.
 - Hand over a summary without your reasoning and all the sources.
 - Draft before you have confirmed context.
