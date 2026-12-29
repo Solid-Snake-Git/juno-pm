@@ -60,7 +60,7 @@ Where the draft appears: only inside the prototype.
   - Each run needs the reference documents supplied again.
   - Risk IDs and temporary incident IDs restart every run, so a temporary ID cannot be matched to a later logged incident. Whether IDs must be stable: [Open].
 - **Review log.** The prototype, not Juno, saves each review: reviewer name, time, edits, and whether it was accepted as is. Transcripts are not saved, and Juno never reads the log [Built, Assumed]. If you meant that nothing at all should persist, this needs to change.
-- **Who can write to it.** Only the reviewing PM, through Accept or Reject [Built]. How long records last:30 days.
+- **Who can write to it.** Only the reviewing PM's, through Accept or Reject [Built]. How long records last:30 days.
 
 ## 05 · Permissions
 | Tier | What it covers |
